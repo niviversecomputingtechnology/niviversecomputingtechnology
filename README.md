@@ -1,8 +1,16 @@
-# NiviVerse Computing Technology
+# Noventra
 
-NiviVerse Computing Technology delivers cloud, AI, software development, and digital transformation solutions that help businesses automate operations and modernize the way they work.
+Noventra delivers cloud, AI, software development, and digital transformation solutions that help businesses automate operations and modernize the way they work.
 
 This repository powers our [GitHub profile](https://github.com/niviversecomputingtechnology) and hosts our public project showcases.
+
+## Sales
+
+<p align="center">
+  <a href="https://niviversecomputingtechnology.github.io/niviversecomputingtechnology/">
+    <img src="assets/sales-poster.png" alt="Noventra Technologies: website, mobile app and custom software development services" width="700">
+  </a>
+</p>
 
 ## Showcase: Project Portfolio
 
@@ -18,3 +26,6 @@ Currently featured:
 ## Get in touch
 
 Open to collaboration on cloud, AI, and product engineering work — reach out via a repository issue or through our profile links.
+
+- **Email:** [niviversecomputingtechnology@gmail.com](mailto:niviversecomputingtechnology@gmail.com)
+- **Website:** https://niviversecomputingtechnology.github.io/niviversecomputingtechnology/
