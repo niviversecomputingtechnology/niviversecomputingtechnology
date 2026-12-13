@@ -16,7 +16,7 @@ This repository powers our [GitHub profile](https://github.com/niviversecomputin
 
 A stacked, client-facing walkthrough of our in-build products — pick a project card, and its full dossier (vision, honest build status, design system, roadmap) swaps in below.
 
-**[→ View the live showcase](https://niviversecomputingtechnology.github.io/niviversecomputingtechnology/)**
+**[→ Our Website ](https://niviversecomputingtechnology.github.io/niviversecomputingtechnology/)**
 
 Currently featured:
 
